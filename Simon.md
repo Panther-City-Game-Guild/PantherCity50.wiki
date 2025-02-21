@@ -3,11 +3,9 @@ Simon is based on the color-pattern matching game from 1978.  In our version, th
  
 
 ## Gameplay
-When you start a new game, Simon generates a random color pattern and teaches it to you.  Once you've seen the pattern, Simon wants you to repeat the pattern back.  Successfully completing a round results calculation of score and lives.
+When you start a new game, Simon generates a random color pattern and teaches it to you.  Once you've seen the pattern, Simon wants you to repeat the pattern back.  When you successfully complete a round, Simon grades your performance and awards you with points and possibly bonus chances.  The faster you recite the pattern, the more points Simon awards you!
 
 At the beginning of each new round, Simon adds a random new color to the end of the existing pattern and teaches you the complete pattern.
-
-The faster you recite the pattern, the more points Simon awards you!
 
 If you make a mistake or two, all may not be lost.  Hint: You are a cat, after all, aren't you?!
 
