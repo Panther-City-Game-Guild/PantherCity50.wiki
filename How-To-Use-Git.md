@@ -13,3 +13,6 @@ On the Issue page, you can see info about what changes need to be made to fix th
 
 When you make a branch give it a good name, branch from main, and select open with GitHub Desktop.
 <img width="441" alt="Screenshot 2025-02-23 at 8 59 30 PM" src="https://github.com/user-attachments/assets/c06ea4ab-fdaa-4bd4-a411-b40dfaa67e89" />
+
+This will check out the new branch on your local repo.
+<img width="863" alt="Screenshot 2025-02-23 at 9 03 45 PM" src="https://github.com/user-attachments/assets/00b1c404-94c0-4ab0-9e8d-4bdfaeda5cdb" />
