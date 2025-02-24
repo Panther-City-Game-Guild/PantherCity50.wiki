@@ -21,3 +21,7 @@ When you make a branch give it a good name, branch from main, and select open wi
 
 This will check out the new branch on your local repo.
 <img width="863" alt="Screenshot 2025-02-23 at 9 03 45 PM" src="https://github.com/user-attachments/assets/00b1c404-94c0-4ab0-9e8d-4bdfaeda5cdb" />
+
+## Making a commit
+
+## Making a Pull Request
