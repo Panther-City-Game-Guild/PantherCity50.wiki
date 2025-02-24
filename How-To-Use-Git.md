@@ -1,6 +1,11 @@
 ## Software
 For this, I will be using GitHub Desktop. You can find the download [here](https://desktop.github.com/download/)
 
+## Clone the repo
+Once you have downloaded and installed GitHub Desktop you can clone the repo by clicking code and then clicking "Open with GitHub Desktop".
+<img width="1122" alt="Screenshot 2025-02-23 at 9 20 11 PM" src="https://github.com/user-attachments/assets/9d59d381-0249-4191-b340-1046653ddb30" />
+
+
 ## Creating a Branch
 First, you need to find an issue you would like to work on. You can browse the current issues by clicking on this tab. 
 <img width="1013" alt="Screenshot 2025-02-23 at 8 37 44 PM" src="https://github.com/user-attachments/assets/a5e4675f-ded0-4b3d-82b4-959092b74b16" />
