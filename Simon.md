@@ -3,9 +3,11 @@ Simon is based on the color-pattern matching game from 1978.  In our version, th
  
 
 ## Gameplay
-When you start a new game, Simon generates a random color pattern and teaches it to you.  Once you've seen the pattern, Simon wants you to repeat the pattern back.  When you successfully complete a round, Simon grades your performance and awards you with points and possibly bonus chances.  The faster you recite the pattern, the more points Simon awards you!
+When you start a new game, Simon generates a random color pattern and teaches it to you.  Once you've seen the pattern, Simon wants you to repeat the pattern back.  When you successfully complete a round, Simon grades your performance and awards you with bonus points.  The faster you recite the pattern, the more points Simon awards you!
 
 At the beginning of each new round, Simon adds a random new color to the end of the existing pattern and teaches you the complete pattern.
+
+Beat all 10 levels to unlock a special reward.
 
 If you make a mistake or two, all may not be lost.  Hint: You are a cat, after all, aren't you?!
 
@@ -14,8 +16,7 @@ It sounds easy, right?  Give it a try and see just how far you get and what priz
 ## Game Controls
 In addition to the universal controls of Panther City 50:
 - Left Mouse Button - Click the colored area that's next in the pattern (working)
-- Keyboard 1-6 - Similar effect to clicking the colored area with your mouse
-- Keyboard Q, W, E, A, S, D - Similar effect as using Keys 1-6
+- Keyboard 1-6 - Similar effect to clicking the colored area with your mouse (working)
 
 ## Art
 As with other Panther City 50 titles, Simon uses pixel art for the gameboard and text on the screen
